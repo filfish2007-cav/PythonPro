@@ -71,4 +71,44 @@ class BusinessAccount(BankAccount):
         print("Withdrawal amount must be a positive number.")
         return False
 
+# 1. Створення рахунків
+acc1 = BankAccount("Олена Коваленко", "UA1001", 1000)
+acc2 = BankAccount("Іван Петренко", "UA1002", 500)
+savings = SavingsAccount("Марія Сидоренко", "UA2001", 0.05, 2000)
+business = BusinessAccount("ТОВ 'ТехноСвіт'", "UA3001", 5000, 1500)
 
+print("--- Початковий стан рахунків ---")
+print(acc1)
+print(acc2)
+print(savings)
+print(business)
+
+# 2. Поповнення та зняття
+print("\n--- Поповнення та зняття ---")
+acc1.deposit(500)
+acc1.withdraw(300)
+print("Баланс acc1 через get_balance():", acc1.get_balance())
+
+# 3. Переказ коштів (звичайний та з використанням кредитного ліміту)
+print("\n--- Перекази ---")
+acc1.transfer(acc2, 400)
+business.transfer(acc2, 3000)  # Перевищує власні 1500, використовує кредитний ліміт
+
+# 4. Нарахування відсотків на накопичувальний рахунок
+print("\n--- Нарахування відсотків ---")
+savings.add_interest()
+
+# 5. Порівняння рахунків (__eq__ та __lt__)
+print("\n--- Порівняння рахунків ---")
+acc1_duplicate = BankAccount("Олена Коваленко", "UA1001", 0)
+print("acc1 == acc2 (різні номери):", acc1 == acc2)
+print("acc1 == acc1_duplicate (однаковий номер):", acc1 == acc1_duplicate)
+print("acc1 < savings (порівняння за балансом):", acc1 < savings)
+
+# 6. Спроби виконати заборонені дії
+print("\n--- Заборонені дії ---")
+acc1.deposit(-100)            # Від'ємне поповнення
+acc1.deposit(0)               # Нульове поповнення
+acc2.withdraw(10000)          # Зняття більше, ніж є на рахунку
+acc1.transfer(acc1, 100)      # Переказ на той самий рахунок
+business.withdraw(10000)      # Перевищення кредитного ліміту бізнес-рахунку
