@@ -1,0 +1,121 @@
+id,product,category,quantity,price,status
+1,Dumbbell Set,Sports,2,65.0,completed
+2,Ergonomic Office Chair,Furniture,4,279.0,completed
+3,USB-C Hub,Electronics,9,45.0,completed
+4,Running Shoes,Footwear,1,85.0,completed
+5,Bluetooth Speaker,Audio,4,59.95,completed
+6,Laptop Pro 15,Electronics,9,1299.99,completed
+7,Dumbbell Set,Sports,9,65.0,completed
+8,Winter Jacket,Clothing,10,120.0,completed
+9,Laptop Pro 15,Electronics,3,1299.99,completed
+10,LED Desk Lamp,Furniture,5,34.99,completed
+11,LED Desk Lamp,Furniture,2,34.99,completed
+12,USB-C Hub,Electronics,6,45.0,pending
+13,Yoga Mat,Sports,5,25.0,pending
+14,Winter Jacket,Clothing,9,120.0,completed
+15,Denim Jeans,Clothing,2,54.5,completed
+16,Dumbbell Set,Sports,10,65.0,cancelled
+17,Cotton T-Shirt,Clothing,10,19.99,completed
+18,Mechanical Keyboard,Electronics,1,89.0,completed
+19,Standing Desk,Furniture,2,450.0,cancelled
+20,USB-C Hub,Electronics,7,45.0,completed
+21,Dumbbell Set,Sports,6,65.0,completed
+22,Cotton T-Shirt,Clothing,4,19.99,completed
+23,Stainless Steel Water Bottle,Accessories,2,18.5,completed
+24,Noise Cancelling Headphones,Audio,9,199.99,pending
+25,Noise Cancelling Headphones,Audio,8,199.99,completed
+26,Dumbbell Set,Sports,9,65.0,completed
+27,LED Desk Lamp,Furniture,1,34.99,completed
+28,Wireless Mouse,Electronics,6,29.5,completed
+29,Mechanical Keyboard,Electronics,4,89.0,cancelled
+30,Blender,Home Appliances,6,49.99,completed
+31,Coffee Maker,Home Appliances,7,79.99,cancelled
+32,Dumbbell Set,Sports,8,65.0,completed
+33,27-inch Monitor,Electronics,4,349.99,pending
+34,Air Fryer,Home Appliances,5,110.0,pending
+35,Running Shoes,Footwear,10,85.0,completed
+36,Studio Microphone,Audio,3,129.0,completed
+37,Mechanical Keyboard,Electronics,1,89.0,cancelled
+38,27-inch Monitor,Electronics,3,349.99,pending
+39,Running Shoes,Footwear,10,85.0,completed
+40,Denim Jeans,Clothing,10,54.5,refunded
+41,Electric Kettle,Home Appliances,5,39.5,refunded
+42,Laptop Pro 15,Electronics,2,1299.99,completed
+43,Air Fryer,Home Appliances,5,110.0,pending
+44,LED Desk Lamp,Furniture,2,34.99,completed
+45,Noise Cancelling Headphones,Audio,8,199.99,completed
+46,Ergonomic Office Chair,Furniture,9,279.0,pending
+47,Electric Kettle,Home Appliances,2,39.5,cancelled
+48,Standing Desk,Furniture,9,450.0,completed
+49,27-inch Monitor,Electronics,6,349.99,pending
+50,Air Fryer,Home Appliances,9,110.0,cancelled
+51,Yoga Mat,Sports,6,25.0,completed
+52,USB-C Hub,Electronics,6,45.0,cancelled
+53,Standing Desk,Furniture,4,450.0,completed
+54,Blender,Home Appliances,2,49.99,completed
+55,Coffee Maker,Home Appliances,2,79.99,refunded
+56,Air Fryer,Home Appliances,3,110.0,completed
+57,Coffee Maker,Home Appliances,9,79.99,completed
+58,Electric Kettle,Home Appliances,10,39.5,completed
+59,Bluetooth Speaker,Audio,9,59.95,pending
+60,Stainless Steel Water Bottle,Accessories,4,18.5,pending
+61,Denim Jeans,Clothing,6,54.5,completed
+62,Electric Kettle,Home Appliances,8,39.5,completed
+63,Studio Microphone,Audio,2,129.0,completed
+64,Blender,Home Appliances,9,49.99,completed
+65,Studio Microphone,Audio,1,129.0,completed
+66,Dumbbell Set,Sports,1,65.0,completed
+67,Wireless Mouse,Electronics,6,29.5,completed
+68,Studio Microphone,Audio,5,129.0,completed
+69,Bluetooth Speaker,Audio,9,59.95,completed
+70,Blender,Home Appliances,10,49.99,completed
+71,Coffee Maker,Home Appliances,7,79.99,completed
+72,USB-C Hub,Electronics,7,45.0,completed
+73,Running Shoes,Footwear,8,85.0,cancelled
+74,Wireless Mouse,Electronics,2,29.5,completed
+75,LED Desk Lamp,Furniture,2,34.99,completed
+76,Bluetooth Speaker,Audio,9,59.95,completed
+77,Running Shoes,Footwear,3,85.0,completed
+78,Studio Microphone,Audio,2,129.0,completed
+79,Air Fryer,Home Appliances,2,110.0,completed
+80,Air Fryer,Home Appliances,1,110.0,refunded
+81,Studio Microphone,Audio,3,129.0,completed
+82,Coffee Maker,Home Appliances,4,79.99,cancelled
+83,Wireless Mouse,Electronics,3,29.5,completed
+84,Denim Jeans,Clothing,5,54.5,cancelled
+85,Winter Jacket,Clothing,5,120.0,completed
+86,Air Fryer,Home Appliances,8,110.0,completed
+87,Standing Desk,Furniture,4,450.0,refunded
+88,Blender,Home Appliances,9,49.99,completed
+89,LED Desk Lamp,Furniture,1,34.99,completed
+90,Coffee Maker,Home Appliances,9,79.99,cancelled
+91,Electric Kettle,Home Appliances,3,39.5,completed
+92,Electric Kettle,Home Appliances,2,39.5,cancelled
+93,Mechanical Keyboard,Electronics,10,89.0,completed
+94,Studio Microphone,Audio,7,129.0,completed
+95,Blender,Home Appliances,4,49.99,completed
+96,Wireless Mouse,Electronics,10,29.5,completed
+97,Backpack,Accessories,10,42.0,completed
+98,LED Desk Lamp,Furniture,5,34.99,completed
+99,Stainless Steel Water Bottle,Accessories,6,18.5,completed
+100,Denim Jeans,Clothing,3,54.5,completed
+101,Standing Desk,Furniture,8,450.0,completed
+102,Mechanical Keyboard,Electronics,1,89.0,completed
+103,Blender,Home Appliances,2,49.99,completed
+104,Bluetooth Speaker,Audio,9,59.95,completed
+105,Cotton T-Shirt,Clothing,2,19.99,cancelled
+106,Cotton T-Shirt,Clothing,5,19.99,completed
+107,Air Fryer,Home Appliances,5,110.0,completed
+108,Dumbbell Set,Sports,9,65.0,completed
+109,Air Fryer,Home Appliances,5,110.0,cancelled
+110,USB-C Hub,Electronics,3,45.0,completed
+111,USB-C Hub,Electronics,9,45.0,completed
+112,Standing Desk,Furniture,10,450.0,completed
+113,LED Desk Lamp,Furniture,4,34.99,completed
+114,Ergonomic Office Chair,Furniture,9,279.0,completed
+115,Wireless Mouse,Electronics,2,29.5,completed
+116,Ergonomic Office Chair,Furniture,1,279.0,completed
+117,27-inch Monitor,Electronics,5,349.99,completed
+118,Winter Jacket,Clothing,9,120.0,pending
+119,Air Fryer,Home Appliances,1,110.0,completed
+120,Stainless Steel Water Bottle,Accessories,3,18.5,completed
